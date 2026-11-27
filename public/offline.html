@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Worthly – You Are Offline</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: #f8fafc;
+      color: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+      padding: 1rem;
+      text-align: center;
+    }
+    .card {
+      background: #ffffff;
+      padding: 2.5rem;
+      border-radius: 1.5rem;
+      box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05);
+      border: 1px solid #e2e8f0;
+      max-width: 420px;
+    }
+    h1 {
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: #4f46e5;
+      margin-top: 1rem;
+    }
+    p {
+      color: #64748b;
+      font-size: 0.875rem;
+      line-height: 1.5;
+      margin-top: 0.5rem;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 1.5rem;
+      padding: 0.75rem 1.5rem;
+      background: #4f46e5;
+      color: #ffffff;
+      text-decoration: none;
+      border-radius: 0.75rem;
+      font-weight: 700;
+      font-size: 0.875rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div style="font-size: 3rem;">⚡</div>
+    <h1>You are currently offline</h1>
+    <p>Worthly requires an active internet connection to retrieve verified live multi-store prices and historical deal data.</p>
+    <a href="/dashboard" class="btn" onclick="window.location.reload();">Retry Connection</a>
+  </div>
+</body>
+</html>

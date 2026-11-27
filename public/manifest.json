@@ -1,0 +1,25 @@
+{
+  "name": "Worthly – AI Shopping Research Assistant",
+  "short_name": "Worthly",
+  "description": "Know the price. Find the value. AI-powered Black Friday shopping intelligence, price history and comparison.",
+  "start_url": "/dashboard",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#4f46e5",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["shopping", "productivity", "utilities"]
+}
